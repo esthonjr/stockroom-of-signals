@@ -1,0 +1,9 @@
+node_modules
+dist
+.hermes
+coverage
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
